@@ -11,6 +11,7 @@ const fetchAIModels = async () => {
   return res.json();
 }
 
+const aIModelsPromise = fetchAIModels(); 
 
 const App = () => {
 
@@ -23,7 +24,6 @@ const App = () => {
 
   
 
-  const aIModelsPromise = fetchAIModels(); 
   return (
     <div>
       <NavBar />
